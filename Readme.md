@@ -16,21 +16,12 @@ Features:
 
 Core Technologies Used:
 
-Java
-Spring Boot
-Spring Security (JWT)
-Spring Data JPA
-MySQL
-Java Mail Sender
-Maven
+Java, Spring Boot, Spring Security (JWT), Spring Data JPA, MySQL, Java Mail Sender, Maven
 
 
 Development Tools:
 
-Eclipse IDE
-Lombok
-Postman
-Git & GitHub
+Eclipse IDE, Lombok, Postman, Git & GitHub
 
 
 Project Structure:
